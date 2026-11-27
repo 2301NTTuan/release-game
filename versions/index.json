@@ -75,8 +75,11 @@
       "source_repository": "2301NTTuan/linh-an-online",
       "tag": "playtest-vc6",
       "telegram": {
+        "attempt": "50f9524656b64956aa5272f6ced24b2a",
+        "destination": "f1e748b297ce783d9b2c57932c2fa66a3e46d47ec8423638e30db846774c1ef6",
+        "payload_sha256": "34053d1ccf84d37ddc463b2837b3ca079bb427c0e14e5485353510577e980c9f",
         "pinned": false,
-        "status": "PENDING"
+        "status": "SENDING"
       },
       "version_code": 6,
       "version_name": "0.1.0-playtest.6"
