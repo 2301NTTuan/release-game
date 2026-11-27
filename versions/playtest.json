@@ -1,6 +1,37 @@
 {
-  "schema_version": 1,
+  "apk_filename": "linh-an-playtest-vc2.apk",
+  "build_date": "2026-11-27T06:00:27+00:00",
+  "built_date_basis": "build_receipt",
+  "certificate_sha256": "91808ef81808a98bcb5feeb1d186c02282f9cb78bf80670148ea8f65c61717a4",
+  "changelog": "OFFLINE PLAYTEST — CHƯA NGHIỆM THU TRÊN ĐIỆN THOẠI.\n\nOwner cho phép phát hành để tải về kiểm thử thực tế, không phải bản Production.\n\n- Phiên bản 0.1.0-playtest.2, versionCode 2; mở ứng dụng Linh An Playtest.\n- Vào thẳng map thử nghiệm, không cần đăng nhập/tạo tài khoản/backend.\n- Settings đổi trực tiếp bốn tộc Chiến, Linh, Cơ, Ảnh; chọn rank kỹ năng 1–7;\n  hồi đầy HP/KI và reset cooldown, dọn hiệu ứng/đạn của tộc cũ.\n- Đóng gói BODY/animation và artwork kỹ năng; HUD có nhãn PLAYTEST • v2 • OFFLINE.\n- Package Playtest riêng, giữ certificate cũ, không ảnh hưởng app Player Alpha.\n\nGate kỹ thuật trên Windows và tài nguyên đóng gói trong APK đã đạt. Khả năng\ncài đặt, chơi offline và hiển thị nhân vật trên điện thoại thật vẫn chờ owner\nkiểm tra. Cài APK, mở đúng Linh An Playtest và thử bốn tộc trong Settings.",
+  "custom_features": [
+    "offline_playtest"
+  ],
+  "download_url": "https://github.com/2301NTTuan/release-game/releases/download/playtest-vc2/linh-an-playtest-vc2.apk",
   "flavor": "playtest",
+  "game": "Linh Ấn Online",
+  "history_url": "https://github.com/2301NTTuan/release-game/releases",
+  "label": "Playtest ngoại tuyến",
+  "owner_character_visibility_review": "PENDING_PHYSICAL_DEVICE",
+  "owner_physical_device_review": "NOT_TESTED",
+  "owner_release_approved": true,
   "package_id": "com.linhannonline.game.playtest",
-  "status": "NO_APPROVED_RELEASE"
+  "prerelease": true,
+  "published_at": "2026-11-27T06:41:54Z",
+  "release_purpose": "offline_playtest_device_testing",
+  "release_url": "https://github.com/2301NTTuan/release-game/releases/tag/playtest-vc2",
+  "schema_version": 1,
+  "sha256": "2065266b4ad96eccbbf089f84a48cce7a1607f3e3fb6c983c91bc6851e243ecc",
+  "signing": "debug",
+  "size_bytes": 169164275,
+  "source_commit": "e53859f92f4af5576fd54177799a28ab0f8487a5",
+  "source_fingerprint": "ee30fae9751a65b2698cabfddad922402d7547514ae21b358816cf2ec0f4d807",
+  "source_repository": "2301NTTuan/linh-an-online",
+  "tag": "playtest-vc2",
+  "telegram": {
+    "pinned": false,
+    "status": "PENDING"
+  },
+  "version_code": 2,
+  "version_name": "0.1.0-playtest.2"
 }
