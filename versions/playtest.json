@@ -1,13 +1,13 @@
 {
-  "apk_filename": "linh-an-playtest-vc2.apk",
-  "build_date": "2026-11-27T06:00:27+00:00",
+  "apk_filename": "linh-an-playtest-vc6.apk",
+  "build_date": "2026-11-27T13:01:53+00:00",
   "built_date_basis": "build_receipt",
   "certificate_sha256": "91808ef81808a98bcb5feeb1d186c02282f9cb78bf80670148ea8f65c61717a4",
-  "changelog": "OFFLINE PLAYTEST — CHƯA NGHIỆM THU TRÊN ĐIỆN THOẠI.\n\nOwner cho phép phát hành để tải về kiểm thử thực tế, không phải bản Production.\n\n- Phiên bản 0.1.0-playtest.2, versionCode 2; mở ứng dụng Linh An Playtest.\n- Vào thẳng map thử nghiệm, không cần đăng nhập/tạo tài khoản/backend.\n- Settings đổi trực tiếp bốn tộc Chiến, Linh, Cơ, Ảnh; chọn rank kỹ năng 1–7;\n  hồi đầy HP/KI và reset cooldown, dọn hiệu ứng/đạn của tộc cũ.\n- Đóng gói BODY/animation và artwork kỹ năng; HUD có nhãn PLAYTEST • v2 • OFFLINE.\n- Package Playtest riêng, giữ certificate cũ, không ảnh hưởng app Player Alpha.\n\nGate kỹ thuật trên Windows và tài nguyên đóng gói trong APK đã đạt. Khả năng\ncài đặt, chơi offline và hiển thị nhân vật trên điện thoại thật vẫn chờ owner\nkiểm tra. Cài APK, mở đúng Linh An Playtest và thử bốn tộc trong Settings.",
+  "changelog": "Offline Playtest 0.1.0-playtest.6 — Gameplay & Combat Polish\n\n- Sửa auto approach hai trục: tiếp cận theo hurtbox, tự điều chỉnh độ cao khi bị vật cản và hủy intent đúng trạng thái.\n- Giữ deadzone joystick thủ công, cho phép trục tự động nhỏ vẫn vượt mép vật cản và thi triển khi đủ tầm.\n- Skill 2 và 16 skill của bốn tộc được kiểm tra theo 7 rank, hai hướng, mặt đất/trên không, mục tiêu đứng yên/di chuyển.\n- Kiểm tra startup offline, BODY bốn tộc, HUD/world ở 1280×720 và 2340×1080.\n\nOFFLINE PLAYTEST — CHƯA NGHIỆM THU TRÊN ĐIỆN THOẠI\nThiết bị Android vật lý: NOT_TESTED.\nNhân vật/art trên thiết bị: PENDING_PHYSICAL_DEVICE.",
   "custom_features": [
     "offline_playtest"
   ],
-  "download_url": "https://github.com/2301NTTuan/release-game/releases/download/playtest-vc2/linh-an-playtest-vc2.apk",
+  "download_url": "https://github.com/2301NTTuan/release-game/releases/download/playtest-vc6/linh-an-playtest-vc6.apk",
   "flavor": "playtest",
   "game": "Linh Ấn Online",
   "history_url": "https://github.com/2301NTTuan/release-game/releases",
@@ -17,25 +17,21 @@
   "owner_release_approved": true,
   "package_id": "com.linhannonline.game.playtest",
   "prerelease": true,
-  "published_at": "2026-11-27T06:41:54Z",
+  "published_at": "2026-11-27T15:25:41Z",
   "release_purpose": "offline_playtest_device_testing",
-  "release_url": "https://github.com/2301NTTuan/release-game/releases/tag/playtest-vc2",
+  "release_url": "https://github.com/2301NTTuan/release-game/releases/tag/playtest-vc6",
   "schema_version": 1,
-  "sha256": "2065266b4ad96eccbbf089f84a48cce7a1607f3e3fb6c983c91bc6851e243ecc",
+  "sha256": "e3a784c0a648014a65bdf45c87a5fe1fe4d81a6acff49e3f756d545496c4f0b9",
   "signing": "debug",
-  "size_bytes": 169164275,
-  "source_commit": "e53859f92f4af5576fd54177799a28ab0f8487a5",
-  "source_fingerprint": "ee30fae9751a65b2698cabfddad922402d7547514ae21b358816cf2ec0f4d807",
+  "size_bytes": 169168371,
+  "source_commit": "c1cd143f16b214364c904dd2a31df9ec831a7b12",
+  "source_fingerprint": "f6cec15e999d72321b4e3225f39f4343760c9d8143f9dfa4add4dc2e9b2544c2",
   "source_repository": "2301NTTuan/linh-an-online",
-  "tag": "playtest-vc2",
+  "tag": "playtest-vc6",
   "telegram": {
-    "attempt": "5c293b10eaa549b4a0cfcefefda55161",
-    "destination": "f1e748b297ce783d9b2c57932c2fa66a3e46d47ec8423638e30db846774c1ef6",
-    "message_id": 3,
-    "payload_sha256": "d65853c4c42bbb874f836081046ded28622c1ab999ea10a4c76fbe8c18c921e4",
-    "pinned": true,
-    "status": "SENT"
+    "pinned": false,
+    "status": "PENDING"
   },
-  "version_code": 2,
-  "version_name": "0.1.0-playtest.2"
+  "version_code": 6,
+  "version_name": "0.1.0-playtest.6"
 }
