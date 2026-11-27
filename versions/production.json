@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "flavor": "production",
+  "package_id": "com.linhannonline.game",
+  "status": "DISABLED_OWNER_IDENTITY_AND_GATES_REQUIRED"
+}

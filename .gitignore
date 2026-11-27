@@ -1,0 +1,12 @@
+*.apk
+*.aab
+*.keystore
+*.jks
+*.p12
+*.key
+.env
+.env.*
+accounts/
+saves/
+*.db
+*.sqlite*
