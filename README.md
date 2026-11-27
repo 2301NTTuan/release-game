@@ -9,6 +9,7 @@ dưới dạng **GitHub Release asset**, không commit vào lịch sử Git.
 - [Lịch sử cập nhật](CHANGELOG.md)
 - [Metadata phiên bản](versions/index.json)
 - Bot thông báo: [@lao_noti_bot](https://t.me/lao_noti_bot)
+- Channel cập nhật: [@lao_updates](https://t.me/lao_updates) — tham gia để nhận thông báo phiên bản mới.
 
 **Chỉ tải các APK có trong Releases.** Thông tin bản mới chỉ được thêm sau khi
 xác minh chữ ký, checksum, provenance và owner duyệt APK đó. Metadata rỗng nghĩa
