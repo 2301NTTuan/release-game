@@ -31,9 +31,10 @@
   "telegram": {
     "attempt": "e4b909d0e7a642fdb0cb8b5b30d9ccb6",
     "destination": "f1e748b297ce783d9b2c57932c2fa66a3e46d47ec8423638e30db846774c1ef6",
+    "message_id": 7,
     "payload_sha256": "aa9bd78813584f27f2bca67af4b8d1871cf976129ab32f2c6ee84bcd2f7b32b8",
     "pinned": false,
-    "status": "SENDING"
+    "status": "SENT"
   },
   "version_code": 7,
   "version_name": "0.1.0-playtest.7"
