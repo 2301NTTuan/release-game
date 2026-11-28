@@ -2,6 +2,32 @@
 
 Chỉ liệt kê các APK đã được owner duyệt và phát hành.
 
+## 0.1.0-playtest.7 — playtest
+
+OFFLINE PLAYTEST — CHƯA NGHIỆM THU TRÊN ĐIỆN THOẠI
+
+Linh Ấn Online 0.1.0-playtest.7 — Gameplay & Combat Polish Phase 2
+
+Cải tiến có thể chơi thử:
+- Joystick đạt ngưỡng chạy 100 px/s sau 16,7 ms thay vì 33,3 ms trong phép đo Windows; giữ nhịp dừng và đổi hướng đã có. Đây không phải số đo độ trễ cảm ứng Android.
+- Skill 2 tăng tốc đạn cơ bản từ 600 lên 700 px/s. Chưởng Chiến/Linh/Cơ/Ảnh xuất phát theo bàn tay thật, có dáng đạn riêng từ artwork từng tộc, trail theo quỹ đạo và flash giữ tại điểm phóng.
+- BODY thi triển bám thời điểm release của payload, giữ động tác tụ lực/ra đòn/hồi phục rõ hơn ở rank cao. Giữ nguyên vai trò, sát thương, KI và cooldown hiện có.
+- Cụm bốn skill hạ thành hai hàng thấp bên phải; joystick bên trái, không thêm nút đánh thường. VFX hỗ trợ trong hơn, impact tan nhanh hơn để đọc nhân vật/quái.
+- Camera phóng thêm 8%, giữ bám mượt và look-ahead nhẹ. Rank trung gian có thêm lớp artwork phụ với đường bay/nhịp xuất hiện khác nhau.
+- Local hit-stop dừng riêng vật lý và đồng hồ tấn công của quái, không đóng băng joystick hoặc toàn game.
+- Nối âm thanh cast/release Chiến/Cơ/Ảnh vào sự kiện thật, thống nhất charge tại World và giữ giới hạn số voice; Linh giữ bộ WAV rừng riêng.
+- Settings Playtest: Unlimited HP/KI mặc định OFF, Reset hồi chiêu và Đặt lại quái/trạng thái chiến đấu. Quái reset vẫn tôn trọng Settings/Pause.
+
+Phạm vi còn PARTIAL / cần feedback:
+- Skill 3–4 và rank 1–7 mới được cải tiến từng phần về trình bày; chưa hoàn thành toàn bộ đợt vẽ lại artwork hay nghiệm thu mỹ thuật. Các tier atlas gốc vẫn được giữ.
+- Cơ chế bay/né vật cản kế thừa v6; AI nâng cao, cân âm thanh tổng thể và tối ưu spike dài hạn còn cần tiếp tục đánh giá.
+- Một số NPC/world art hình học hoặc pha trộn cũ vẫn tồn tại. Đây là nợ nội dung production; không coi là artwork đã được duyệt.
+- Android physical-device: NOT_TESTED. Cần thử cài/cập nhật, startup offline, hai ngón tay, camera, HP/KI/reset, âm thanh và FPS/nhiệt/bộ nhớ khi chơi lâu trên điện thoại.
+
+Chỉ dành cho Offline Playtest, vào thẳng map, không cần backend. Không phải Beta/Production và không phải nghiệm thu trên điện thoại.
+
+[Tải APK](https://github.com/2301NTTuan/release-game/releases/download/playtest-vc7/linh-an-playtest-vc7.apk) · SHA256 `b28281876c72dd35c9ba85616eeda46de89774513944e06177a4b9a9175be441`
+
 ## 0.1.0-playtest.6 — playtest
 
 Offline Playtest 0.1.0-playtest.6 — Gameplay & Combat Polish

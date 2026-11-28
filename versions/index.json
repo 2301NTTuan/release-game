@@ -1,6 +1,6 @@
 {
   "latest": {
-    "playtest": "playtest-vc6"
+    "playtest": "playtest-vc7"
   },
   "releases": [
     {
@@ -84,6 +84,43 @@
       },
       "version_code": 6,
       "version_name": "0.1.0-playtest.6"
+    },
+    {
+      "apk_filename": "linh-an-playtest-vc7.apk",
+      "build_date": "2026-11-27T21:53:16+00:00",
+      "built_date_basis": "build_receipt",
+      "certificate_sha256": "91808ef81808a98bcb5feeb1d186c02282f9cb78bf80670148ea8f65c61717a4",
+      "changelog": "OFFLINE PLAYTEST — CHƯA NGHIỆM THU TRÊN ĐIỆN THOẠI\n\nLinh Ấn Online 0.1.0-playtest.7 — Gameplay & Combat Polish Phase 2\n\nCải tiến có thể chơi thử:\n- Joystick đạt ngưỡng chạy 100 px/s sau 16,7 ms thay vì 33,3 ms trong phép đo Windows; giữ nhịp dừng và đổi hướng đã có. Đây không phải số đo độ trễ cảm ứng Android.\n- Skill 2 tăng tốc đạn cơ bản từ 600 lên 700 px/s. Chưởng Chiến/Linh/Cơ/Ảnh xuất phát theo bàn tay thật, có dáng đạn riêng từ artwork từng tộc, trail theo quỹ đạo và flash giữ tại điểm phóng.\n- BODY thi triển bám thời điểm release của payload, giữ động tác tụ lực/ra đòn/hồi phục rõ hơn ở rank cao. Giữ nguyên vai trò, sát thương, KI và cooldown hiện có.\n- Cụm bốn skill hạ thành hai hàng thấp bên phải; joystick bên trái, không thêm nút đánh thường. VFX hỗ trợ trong hơn, impact tan nhanh hơn để đọc nhân vật/quái.\n- Camera phóng thêm 8%, giữ bám mượt và look-ahead nhẹ. Rank trung gian có thêm lớp artwork phụ với đường bay/nhịp xuất hiện khác nhau.\n- Local hit-stop dừng riêng vật lý và đồng hồ tấn công của quái, không đóng băng joystick hoặc toàn game.\n- Nối âm thanh cast/release Chiến/Cơ/Ảnh vào sự kiện thật, thống nhất charge tại World và giữ giới hạn số voice; Linh giữ bộ WAV rừng riêng.\n- Settings Playtest: Unlimited HP/KI mặc định OFF, Reset hồi chiêu và Đặt lại quái/trạng thái chiến đấu. Quái reset vẫn tôn trọng Settings/Pause.\n\nPhạm vi còn PARTIAL / cần feedback:\n- Skill 3–4 và rank 1–7 mới được cải tiến từng phần về trình bày; chưa hoàn thành toàn bộ đợt vẽ lại artwork hay nghiệm thu mỹ thuật. Các tier atlas gốc vẫn được giữ.\n- Cơ chế bay/né vật cản kế thừa v6; AI nâng cao, cân âm thanh tổng thể và tối ưu spike dài hạn còn cần tiếp tục đánh giá.\n- Một số NPC/world art hình học hoặc pha trộn cũ vẫn tồn tại. Đây là nợ nội dung production; không coi là artwork đã được duyệt.\n- Android physical-device: NOT_TESTED. Cần thử cài/cập nhật, startup offline, hai ngón tay, camera, HP/KI/reset, âm thanh và FPS/nhiệt/bộ nhớ khi chơi lâu trên điện thoại.\n\nChỉ dành cho Offline Playtest, vào thẳng map, không cần backend. Không phải Beta/Production và không phải nghiệm thu trên điện thoại.",
+      "custom_features": [
+        "offline_playtest"
+      ],
+      "download_url": "https://github.com/2301NTTuan/release-game/releases/download/playtest-vc7/linh-an-playtest-vc7.apk",
+      "flavor": "playtest",
+      "game": "Linh Ấn Online",
+      "history_url": "https://github.com/2301NTTuan/release-game/releases",
+      "label": "Playtest ngoại tuyến",
+      "owner_character_visibility_review": "PENDING_PHYSICAL_DEVICE",
+      "owner_physical_device_review": "NOT_TESTED",
+      "owner_release_approved": true,
+      "package_id": "com.linhannonline.game.playtest",
+      "prerelease": true,
+      "published_at": "2026-11-28T00:29:59Z",
+      "release_purpose": "offline_playtest_device_testing",
+      "release_url": "https://github.com/2301NTTuan/release-game/releases/tag/playtest-vc7",
+      "schema_version": 1,
+      "sha256": "b28281876c72dd35c9ba85616eeda46de89774513944e06177a4b9a9175be441",
+      "signing": "debug",
+      "size_bytes": 169172636,
+      "source_commit": "e086deb3d7c7a79cb6917591ba75ec01bd8c81aa",
+      "source_fingerprint": "50c7520624c088190478a6ad831eb28083efc8b09f6241ba8177ce462a3c26e3",
+      "source_repository": "2301NTTuan/linh-an-online",
+      "tag": "playtest-vc7",
+      "telegram": {
+        "pinned": false,
+        "status": "PENDING"
+      },
+      "version_code": 7,
+      "version_name": "0.1.0-playtest.7"
     }
   ],
   "repository": "2301NTTuan/release-game",
