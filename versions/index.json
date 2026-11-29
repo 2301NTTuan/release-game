@@ -161,7 +161,7 @@
         "destination": "f1e748b297ce783d9b2c57932c2fa66a3e46d47ec8423638e30db846774c1ef6",
         "message_id": 9,
         "payload_sha256": "a160648a69830a1ab3f32901cfae3119f45a24ddd8c3f709793f320c3b8460da",
-        "pinned": false,
+        "pinned": true,
         "status": "SENT"
       },
       "version_code": 8,
