@@ -2,6 +2,20 @@
 
 Chỉ liệt kê các APK đã được owner duyệt và phát hành.
 
+## 0.1.0-playtest.9 — playtest
+
+OFFLINE PLAYTEST — CHƯA NGHIỆM THU TRÊN ĐIỆN THOẠI.
+
+- Nâng cấp RUN và FLY BODY nguyên bản cho cả bốn tộc bằng Codex Business; giữ scale, pivot, danh tính tộc và các hàng CAST/skill đang có. Chiến RUN dùng tám key pose tạo riêng; Linh/Cơ/Ảnh dùng các chu kỳ tám pose mới.
+- Thay artwork NPC dịch vụ bằng các vai trò có hình dáng, IDLE/WALK/TALK và chân đế riêng; bổ sung NPC phụ, huấn luyện/sửa trị của Linh. Candidate có nền đục bị loại và được Business revision trước khi ghép.
+- Sửa thứ tự vẽ để các lớp cảnh đã có thực sự xuất hiện; bổ sung bốn nền vẽ cho xưởng cơ giới, đèo núi, không thành và hồ gương tối. Sàn/bục bốn vùng dùng vật liệu vẽ nguyên bản, giữ nguyên va chạm.
+- Business chạy bằng home riêng ~/.codex-business và provider OpenAI qua đúng Git Bash dispatch. Lỗi 403 cũ do kế thừa sai home/provider; không phải mất quyền ImageGen. Không đổi authentication hoặc dùng API ảnh trả phí.
+- Knowledge base: 200/200 video đã được xem contact sheet sàng lọc, 24 nhóm; 13 video có phân tích đoạn chọn lọc, 187 ở mức tổng quan. Không phải xem liên tục toàn bộ video; nghe âm thanh chưa được xác minh. Không sao chép/đóng gói tài nguyên NRO.
+
+Giữ các sửa chuyển động, airborne approach, rider, menu/touch và cache âm thanh từ vc8. Đây là bản offline để thử thiết bị, không phải nghiệm thu production hoặc MMORPG online. Android vật lý NOT_TESTED; BODY PENDING_PHYSICAL_DEVICE. Chưa xác nhận nghe âm thanh, cảm giác hai ngón, 60 FPS hoặc ổn định kéo dài trên điện thoại.
+
+[Tải APK](https://github.com/2301NTTuan/release-game/releases/download/playtest-vc9/linh-an-playtest-vc9.apk) · SHA256 `5f5c7696b97de4bbd70914fce9c0be12a3be0a1eeb5fc6b0fd8f622ea75e3ea7`
+
 ## 0.1.0-playtest.8 — playtest
 
 Offline Playtest — chưa nghiệm thu trên điện thoại.

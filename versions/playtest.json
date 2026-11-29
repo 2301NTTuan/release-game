@@ -1,13 +1,13 @@
 {
-  "apk_filename": "linh-an-playtest-vc8.apk",
-  "build_date": "2026-11-29T05:29:54+00:00",
+  "apk_filename": "linh-an-playtest-vc9.apk",
+  "build_date": "2026-11-29T09:33:02+00:00",
   "built_date_basis": "build_receipt",
   "certificate_sha256": "91808ef81808a98bcb5feeb1d186c02282f9cb78bf80670148ea8f65c61717a4",
-  "changelog": "Offline Playtest — chưa nghiệm thu trên điện thoại.\n\n- Giữ tỉ lệ BODY nhất quán khi RUN/FLY/CAST; thao tác skill bị từ chối do hồi chiêu hoặc KI không còn ép nhân vật đang di chuyển sang pose HURT.\n- Sửa rider dùng nhầm tộc, che BODY khi cast/hurt/chết, phóng to 52% và hở chân trên ván; kiểm tra bốn tộc, năm ván và hai hướng.\n- Tách tiếp cận mục tiêu trên không cho cận chiến/tầm xa, giữ thao tác hủy bằng joystick; làm nóng cache âm thanh theo từng frame và nối vòng gió bay để tránh hụt âm ở đường nối.\n- Menu gọn hơn, giữ HP/KI và tab dễ thấy; cuộn lồng nhau, tách tap/swipe và hai ngón. Khung nhiệm vụ nguyên bản từ Business được xử lý alpha bằng Sprite Forge local, kiểm tra 16 capture desktop ở hai tỉ lệ màn hình.\n- Knowledge base đã sàng lọc trực quan 200/200 video thuộc 24 nhóm; 7 video được phân tích đoạn chọn lọc. Không đóng gói hoặc sao chép tài nguyên NRO.\n\nGiới hạn còn mở: artwork BODY/RUN/FLY chưa nghiệm thu hoàn chỉnh; revision RUN qua Business đang bị ImageGen HTTP403 (quyền generation của group). Không đưa candidate lỗi vào bản này. Chưa xác nhận cảm giác điều khiển, nghe âm thanh, 60 FPS hoặc độ ổn định trên Android thật. Bản này dùng cho kiểm thử thiết bị, không phải production hay MMORPG online.\n\nĐo desktop còn ghi nhận một spike 56 ms và khởi tạo màn khoảng 5,25 giây; không cam kết đã hết khựng hoặc đạt 60 FPS trên điện thoại.",
+  "changelog": "OFFLINE PLAYTEST — CHƯA NGHIỆM THU TRÊN ĐIỆN THOẠI.\n\n- Nâng cấp RUN và FLY BODY nguyên bản cho cả bốn tộc bằng Codex Business; giữ scale, pivot, danh tính tộc và các hàng CAST/skill đang có. Chiến RUN dùng tám key pose tạo riêng; Linh/Cơ/Ảnh dùng các chu kỳ tám pose mới.\n- Thay artwork NPC dịch vụ bằng các vai trò có hình dáng, IDLE/WALK/TALK và chân đế riêng; bổ sung NPC phụ, huấn luyện/sửa trị của Linh. Candidate có nền đục bị loại và được Business revision trước khi ghép.\n- Sửa thứ tự vẽ để các lớp cảnh đã có thực sự xuất hiện; bổ sung bốn nền vẽ cho xưởng cơ giới, đèo núi, không thành và hồ gương tối. Sàn/bục bốn vùng dùng vật liệu vẽ nguyên bản, giữ nguyên va chạm.\n- Business chạy bằng home riêng ~/.codex-business và provider OpenAI qua đúng Git Bash dispatch. Lỗi 403 cũ do kế thừa sai home/provider; không phải mất quyền ImageGen. Không đổi authentication hoặc dùng API ảnh trả phí.\n- Knowledge base: 200/200 video đã được xem contact sheet sàng lọc, 24 nhóm; 13 video có phân tích đoạn chọn lọc, 187 ở mức tổng quan. Không phải xem liên tục toàn bộ video; nghe âm thanh chưa được xác minh. Không sao chép/đóng gói tài nguyên NRO.\n\nGiữ các sửa chuyển động, airborne approach, rider, menu/touch và cache âm thanh từ vc8. Đây là bản offline để thử thiết bị, không phải nghiệm thu production hoặc MMORPG online. Android vật lý NOT_TESTED; BODY PENDING_PHYSICAL_DEVICE. Chưa xác nhận nghe âm thanh, cảm giác hai ngón, 60 FPS hoặc ổn định kéo dài trên điện thoại.",
   "custom_features": [
     "offline_playtest"
   ],
-  "download_url": "https://github.com/2301NTTuan/release-game/releases/download/playtest-vc8/linh-an-playtest-vc8.apk",
+  "download_url": "https://github.com/2301NTTuan/release-game/releases/download/playtest-vc9/linh-an-playtest-vc9.apk",
   "flavor": "playtest",
   "game": "Linh Ấn Online",
   "history_url": "https://github.com/2301NTTuan/release-game/releases",
@@ -17,25 +17,21 @@
   "owner_release_approved": true,
   "package_id": "com.linhannonline.game.playtest",
   "prerelease": true,
-  "published_at": "2026-11-29T05:55:27Z",
+  "published_at": "2026-11-29T09:48:55Z",
   "release_purpose": "offline_playtest_device_testing",
-  "release_url": "https://github.com/2301NTTuan/release-game/releases/tag/playtest-vc8",
+  "release_url": "https://github.com/2301NTTuan/release-game/releases/tag/playtest-vc9",
   "schema_version": 1,
-  "sha256": "4e800c63d79dd77b7e8e2b199bfc746f8e3df01ad7af8bbafeeee72f161ce6e8",
+  "sha256": "5f5c7696b97de4bbd70914fce9c0be12a3be0a1eeb5fc6b0fd8f622ea75e3ea7",
   "signing": "debug",
-  "size_bytes": 169422711,
-  "source_commit": "bf2cab73d274ab6475c79973d600c5557d308de1",
-  "source_fingerprint": "6a67c48cd011e171765ef72ad9b8be1503965c235f12ad28371c844150bb29e4",
+  "size_bytes": 180636134,
+  "source_commit": "b82919b53059e619848135fe9cdacd2a68abddf7",
+  "source_fingerprint": "a4a6a86c9771419b12c563cac6de1aea2b682396a1209af99c53bd106a8c68f8",
   "source_repository": "2301NTTuan/linh-an-online",
-  "tag": "playtest-vc8",
+  "tag": "playtest-vc9",
   "telegram": {
-    "attempt": "634e23b274ba4fe39592ff8762598400",
-    "destination": "f1e748b297ce783d9b2c57932c2fa66a3e46d47ec8423638e30db846774c1ef6",
-    "message_id": 9,
-    "payload_sha256": "a160648a69830a1ab3f32901cfae3119f45a24ddd8c3f709793f320c3b8460da",
-    "pinned": true,
-    "status": "SENT"
+    "pinned": false,
+    "status": "PENDING"
   },
-  "version_code": 8,
-  "version_name": "0.1.0-playtest.8"
+  "version_code": 9,
+  "version_name": "0.1.0-playtest.9"
 }

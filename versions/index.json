@@ -1,6 +1,6 @@
 {
   "latest": {
-    "playtest": "playtest-vc8"
+    "playtest": "playtest-vc9"
   },
   "releases": [
     {
@@ -166,6 +166,43 @@
       },
       "version_code": 8,
       "version_name": "0.1.0-playtest.8"
+    },
+    {
+      "apk_filename": "linh-an-playtest-vc9.apk",
+      "build_date": "2026-11-29T09:33:02+00:00",
+      "built_date_basis": "build_receipt",
+      "certificate_sha256": "91808ef81808a98bcb5feeb1d186c02282f9cb78bf80670148ea8f65c61717a4",
+      "changelog": "OFFLINE PLAYTEST — CHƯA NGHIỆM THU TRÊN ĐIỆN THOẠI.\n\n- Nâng cấp RUN và FLY BODY nguyên bản cho cả bốn tộc bằng Codex Business; giữ scale, pivot, danh tính tộc và các hàng CAST/skill đang có. Chiến RUN dùng tám key pose tạo riêng; Linh/Cơ/Ảnh dùng các chu kỳ tám pose mới.\n- Thay artwork NPC dịch vụ bằng các vai trò có hình dáng, IDLE/WALK/TALK và chân đế riêng; bổ sung NPC phụ, huấn luyện/sửa trị của Linh. Candidate có nền đục bị loại và được Business revision trước khi ghép.\n- Sửa thứ tự vẽ để các lớp cảnh đã có thực sự xuất hiện; bổ sung bốn nền vẽ cho xưởng cơ giới, đèo núi, không thành và hồ gương tối. Sàn/bục bốn vùng dùng vật liệu vẽ nguyên bản, giữ nguyên va chạm.\n- Business chạy bằng home riêng ~/.codex-business và provider OpenAI qua đúng Git Bash dispatch. Lỗi 403 cũ do kế thừa sai home/provider; không phải mất quyền ImageGen. Không đổi authentication hoặc dùng API ảnh trả phí.\n- Knowledge base: 200/200 video đã được xem contact sheet sàng lọc, 24 nhóm; 13 video có phân tích đoạn chọn lọc, 187 ở mức tổng quan. Không phải xem liên tục toàn bộ video; nghe âm thanh chưa được xác minh. Không sao chép/đóng gói tài nguyên NRO.\n\nGiữ các sửa chuyển động, airborne approach, rider, menu/touch và cache âm thanh từ vc8. Đây là bản offline để thử thiết bị, không phải nghiệm thu production hoặc MMORPG online. Android vật lý NOT_TESTED; BODY PENDING_PHYSICAL_DEVICE. Chưa xác nhận nghe âm thanh, cảm giác hai ngón, 60 FPS hoặc ổn định kéo dài trên điện thoại.",
+      "custom_features": [
+        "offline_playtest"
+      ],
+      "download_url": "https://github.com/2301NTTuan/release-game/releases/download/playtest-vc9/linh-an-playtest-vc9.apk",
+      "flavor": "playtest",
+      "game": "Linh Ấn Online",
+      "history_url": "https://github.com/2301NTTuan/release-game/releases",
+      "label": "Playtest ngoại tuyến",
+      "owner_character_visibility_review": "PENDING_PHYSICAL_DEVICE",
+      "owner_physical_device_review": "NOT_TESTED",
+      "owner_release_approved": true,
+      "package_id": "com.linhannonline.game.playtest",
+      "prerelease": true,
+      "published_at": "2026-11-29T09:48:55Z",
+      "release_purpose": "offline_playtest_device_testing",
+      "release_url": "https://github.com/2301NTTuan/release-game/releases/tag/playtest-vc9",
+      "schema_version": 1,
+      "sha256": "5f5c7696b97de4bbd70914fce9c0be12a3be0a1eeb5fc6b0fd8f622ea75e3ea7",
+      "signing": "debug",
+      "size_bytes": 180636134,
+      "source_commit": "b82919b53059e619848135fe9cdacd2a68abddf7",
+      "source_fingerprint": "a4a6a86c9771419b12c563cac6de1aea2b682396a1209af99c53bd106a8c68f8",
+      "source_repository": "2301NTTuan/linh-an-online",
+      "tag": "playtest-vc9",
+      "telegram": {
+        "pinned": false,
+        "status": "PENDING"
+      },
+      "version_code": 9,
+      "version_name": "0.1.0-playtest.9"
     }
   ],
   "repository": "2301NTTuan/release-game",
