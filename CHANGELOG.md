@@ -2,6 +2,22 @@
 
 Chỉ liệt kê các APK đã được owner duyệt và phát hành.
 
+## 0.1.0-playtest.8 — playtest
+
+Offline Playtest — chưa nghiệm thu trên điện thoại.
+
+- Giữ tỉ lệ BODY nhất quán khi RUN/FLY/CAST; thao tác skill bị từ chối do hồi chiêu hoặc KI không còn ép nhân vật đang di chuyển sang pose HURT.
+- Sửa rider dùng nhầm tộc, che BODY khi cast/hurt/chết, phóng to 52% và hở chân trên ván; kiểm tra bốn tộc, năm ván và hai hướng.
+- Tách tiếp cận mục tiêu trên không cho cận chiến/tầm xa, giữ thao tác hủy bằng joystick; làm nóng cache âm thanh theo từng frame và nối vòng gió bay để tránh hụt âm ở đường nối.
+- Menu gọn hơn, giữ HP/KI và tab dễ thấy; cuộn lồng nhau, tách tap/swipe và hai ngón. Khung nhiệm vụ nguyên bản từ Business được xử lý alpha bằng Sprite Forge local, kiểm tra 16 capture desktop ở hai tỉ lệ màn hình.
+- Knowledge base đã sàng lọc trực quan 200/200 video thuộc 24 nhóm; 7 video được phân tích đoạn chọn lọc. Không đóng gói hoặc sao chép tài nguyên NRO.
+
+Giới hạn còn mở: artwork BODY/RUN/FLY chưa nghiệm thu hoàn chỉnh; revision RUN qua Business đang bị ImageGen HTTP403 (quyền generation của group). Không đưa candidate lỗi vào bản này. Chưa xác nhận cảm giác điều khiển, nghe âm thanh, 60 FPS hoặc độ ổn định trên Android thật. Bản này dùng cho kiểm thử thiết bị, không phải production hay MMORPG online.
+
+Đo desktop còn ghi nhận một spike 56 ms và khởi tạo màn khoảng 5,25 giây; không cam kết đã hết khựng hoặc đạt 60 FPS trên điện thoại.
+
+[Tải APK](https://github.com/2301NTTuan/release-game/releases/download/playtest-vc8/linh-an-playtest-vc8.apk) · SHA256 `4e800c63d79dd77b7e8e2b199bfc746f8e3df01ad7af8bbafeeee72f161ce6e8`
+
 ## 0.1.0-playtest.7 — playtest
 
 OFFLINE PLAYTEST — CHƯA NGHIỆM THU TRÊN ĐIỆN THOẠI

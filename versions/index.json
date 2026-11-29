@@ -1,6 +1,6 @@
 {
   "latest": {
-    "playtest": "playtest-vc7"
+    "playtest": "playtest-vc8"
   },
   "releases": [
     {
@@ -125,6 +125,43 @@
       },
       "version_code": 7,
       "version_name": "0.1.0-playtest.7"
+    },
+    {
+      "apk_filename": "linh-an-playtest-vc8.apk",
+      "build_date": "2026-11-29T05:29:54+00:00",
+      "built_date_basis": "build_receipt",
+      "certificate_sha256": "91808ef81808a98bcb5feeb1d186c02282f9cb78bf80670148ea8f65c61717a4",
+      "changelog": "Offline Playtest — chưa nghiệm thu trên điện thoại.\n\n- Giữ tỉ lệ BODY nhất quán khi RUN/FLY/CAST; thao tác skill bị từ chối do hồi chiêu hoặc KI không còn ép nhân vật đang di chuyển sang pose HURT.\n- Sửa rider dùng nhầm tộc, che BODY khi cast/hurt/chết, phóng to 52% và hở chân trên ván; kiểm tra bốn tộc, năm ván và hai hướng.\n- Tách tiếp cận mục tiêu trên không cho cận chiến/tầm xa, giữ thao tác hủy bằng joystick; làm nóng cache âm thanh theo từng frame và nối vòng gió bay để tránh hụt âm ở đường nối.\n- Menu gọn hơn, giữ HP/KI và tab dễ thấy; cuộn lồng nhau, tách tap/swipe và hai ngón. Khung nhiệm vụ nguyên bản từ Business được xử lý alpha bằng Sprite Forge local, kiểm tra 16 capture desktop ở hai tỉ lệ màn hình.\n- Knowledge base đã sàng lọc trực quan 200/200 video thuộc 24 nhóm; 7 video được phân tích đoạn chọn lọc. Không đóng gói hoặc sao chép tài nguyên NRO.\n\nGiới hạn còn mở: artwork BODY/RUN/FLY chưa nghiệm thu hoàn chỉnh; revision RUN qua Business đang bị ImageGen HTTP403 (quyền generation của group). Không đưa candidate lỗi vào bản này. Chưa xác nhận cảm giác điều khiển, nghe âm thanh, 60 FPS hoặc độ ổn định trên Android thật. Bản này dùng cho kiểm thử thiết bị, không phải production hay MMORPG online.\n\nĐo desktop còn ghi nhận một spike 56 ms và khởi tạo màn khoảng 5,25 giây; không cam kết đã hết khựng hoặc đạt 60 FPS trên điện thoại.",
+      "custom_features": [
+        "offline_playtest"
+      ],
+      "download_url": "https://github.com/2301NTTuan/release-game/releases/download/playtest-vc8/linh-an-playtest-vc8.apk",
+      "flavor": "playtest",
+      "game": "Linh Ấn Online",
+      "history_url": "https://github.com/2301NTTuan/release-game/releases",
+      "label": "Playtest ngoại tuyến",
+      "owner_character_visibility_review": "PENDING_PHYSICAL_DEVICE",
+      "owner_physical_device_review": "NOT_TESTED",
+      "owner_release_approved": true,
+      "package_id": "com.linhannonline.game.playtest",
+      "prerelease": true,
+      "published_at": "2026-11-29T05:55:27Z",
+      "release_purpose": "offline_playtest_device_testing",
+      "release_url": "https://github.com/2301NTTuan/release-game/releases/tag/playtest-vc8",
+      "schema_version": 1,
+      "sha256": "4e800c63d79dd77b7e8e2b199bfc746f8e3df01ad7af8bbafeeee72f161ce6e8",
+      "signing": "debug",
+      "size_bytes": 169422711,
+      "source_commit": "bf2cab73d274ab6475c79973d600c5557d308de1",
+      "source_fingerprint": "6a67c48cd011e171765ef72ad9b8be1503965c235f12ad28371c844150bb29e4",
+      "source_repository": "2301NTTuan/linh-an-online",
+      "tag": "playtest-vc8",
+      "telegram": {
+        "pinned": false,
+        "status": "PENDING"
+      },
+      "version_code": 8,
+      "version_name": "0.1.0-playtest.8"
     }
   ],
   "repository": "2301NTTuan/release-game",
