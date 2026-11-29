@@ -29,8 +29,11 @@
   "source_repository": "2301NTTuan/linh-an-online",
   "tag": "playtest-vc8",
   "telegram": {
+    "attempt": "634e23b274ba4fe39592ff8762598400",
+    "destination": "f1e748b297ce783d9b2c57932c2fa66a3e46d47ec8423638e30db846774c1ef6",
+    "payload_sha256": "a160648a69830a1ab3f32901cfae3119f45a24ddd8c3f709793f320c3b8460da",
     "pinned": false,
-    "status": "PENDING"
+    "status": "SENDING"
   },
   "version_code": 8,
   "version_name": "0.1.0-playtest.8"
